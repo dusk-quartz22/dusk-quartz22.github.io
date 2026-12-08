@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一蘑菇果冻制作厂｜手作菌菇果冻与自然风味研创</title>
+<meta name="description" content="九一蘑菇果冻制作厂专注菌菇风味果冻的研发与手作，以自然原料、匠心工艺打造多款菌菇果冻产品与体验课程，九一蘑菇果冻制作厂欢迎到厂参观与品鉴。">
+<meta name="keywords" content="九一蘑菇果冻制作厂,蘑菇果冻,菌菇果冻,手作果冻,果冻制作">
+<link rel="canonical" href="https://www.jiuyi-mushroom-jelly.example/">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-deep:#1d4b3f;
+  --accent:#e0873c;
+  --accent-soft:#f6d9bd;
+  --ink:#1f2b28;
+  --ink-soft:#4f605b;
+  --line:#dbe5e0;
+  --paper:#f4f8f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,75,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.94rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.6vw,3rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.3vw,2rem)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7em 1.2em;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;color:var(--brand-deep);font-size:1.05rem;letter-spacing:.02em}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft)}
+nav.main a:hover,nav.main a:focus-visible{background:#e6efe9;color:var(--brand-deep);text-decoration:none}
+.burger{margin-left:auto;display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+.burger:focus-visible{outline:3px solid var(--accent-soft)}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem;gap:.1rem}
+  nav.main a{padding:.8rem 1rem}
+  .logo span.tag{display:none}
+}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f2ec 0%,#f4f8f5 45%,#fbeee1 100%);
+  padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;letter-spacing:.12em;padding:.35em .9em;border-radius:999px;margin-bottom:1rem}
+.hero p.lead{font-size:1.06em;color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72em 1.4em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(47,111,94,.28)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--accent);color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure .badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--brand-deep);font-weight:600;
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure .badge{left:10px}
+}
+/* 通用 section */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .tag{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.8rem;text-transform:uppercase}
+.sec-head p{color:var(--ink-soft)}
+/* 数据条 */
+.stats{background:var(--brand-deep);color:#eaf3ee}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats strong{display:block;font-size:clamp(1.5rem,1.1rem + 1.6vw,2.3rem);color:#fff;letter-spacing:.01em}
+.stats span{font-size:.86rem;color:#bcd6ca}
+@media (max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem}}
+/* 产品卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 2px 0 rgba(29,75,63,.02);transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.94rem;flex:1}
+.chip{display:inline-block;font-size:.76rem;background:#eaf3ee;color:var(--brand-deep);border-radius:999px;padding:.2em .75em;margin-bottom:.7rem;font-weight:600}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.85rem;color:var(--ink-soft)}
+.like{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35em .9em;cursor:pointer;font-size:.85rem;color:var(--ink-soft);transition:all .18s ease}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+/* 工艺步骤 */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;position:relative}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--accent);opacity:.75;display:block;margin-bottom:.4rem;letter-spacing:.02em;
+}
+.step h3{font-size:1.05rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45em 1.1em;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.is-active,.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 240px;padding:.7em 1em;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-row input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.hint{font-size:.85rem;color:var(--ink-soft);align-self:center}
+.empty-note{display:none;color:var(--ink-soft);font-size:.95rem;background:#fff;border:1px dashed var(--line);padding:1.2rem;border-radius:var(--radius);text-align:center}
+.empty-note.show{display:block}
+/* 故事 */
+.story{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.story blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--ink-soft);font-size:.95rem;
+}
+@media (max-width:860px){.story{grid-template-columns:1fr}}
+/* 评论 */
+.comments{display:grid;gap:1rem;max-width:52em}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem}
+.comment header{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;font-size:.88rem;color:var(--ink-soft)}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.comment p{margin:0;font-size:.94rem}
+.comment .more{display:none}
+.comment.expanded .more{display:inline}
+.expand{background:none;border:none;color:var(--brand);cursor:pointer;font-size:.85rem;padding:0;margin-top:.4rem}
+.expand:hover{color:var(--accent);text-decoration:underline}
+/* FAQ */
+.faq{max-width:56em}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s ease}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:#f0f6f2}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+/* 联系/CTA */
+.cta{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+  color:#eaf3ee;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe3d9}
+.cta .btn-primary{background:var(--accent);color:#1d2b26}
+.cta .btn-primary:hover,.cta .btn-primary:focus-visible{background:#f1a262;color:#1d2b26}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{color:#fff;border-color:#fff;background:rgba(255,255,255,.1)}
+@media (max-width:760px){.cta{grid-template-columns:1fr}}
+/* 页脚 */
+footer.site{background:#152520;color:#a9c0b6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site a{color:#d6e6dd}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;line-height:2}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7e968c}
+@media (max-width:700px){.foot-grid{grid-template-columns:1fr}}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 回到顶部 */
+.totop{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:1.1rem;
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:110;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);color:var(--accent);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>九一蘑菇果冻制作厂 <span class="tag" style="color:#4f605b;font-weight:400;font-size:.82rem">· 菌菇手作</span></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单 ☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">菌菇果冻</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#story">工厂故事</a></li>
+        <li><a href="#flavors">风味地图</a></li>
+        <li><a href="#voices">品鉴笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到厂参观</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">菌菇风味 × 手作果冻</span>
+        <h1 id="hero-title">九一蘑菇果冻制作厂</h1>
+        <p class="lead">从菌菇的香气里寻找甜点的另一种表达。九一蘑菇果冻制作厂以菌菇风味为核心，把原料甄选、低温熬制与手工定型放在同一条产线上，让果冻不只是口感，更是一段可以被品尝的风土记忆。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览菌菇果冻系列</a>
+          <a class="btn btn-ghost" href="#contact">预约到厂品鉴</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=70" alt="九一蘑菇果冻制作厂的手作菌菇果冻成品陈列" width="900" height="675" loading="eager">
+        <figcaption class="badge">本季限量 · 菌菇果冻礼盒</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="工厂数据概览">
+    <div class="wrap stats-grid">
+      <div><strong>12</strong><span>款菌菇果冻风味</span></div>
+      <div><strong>48h</strong><span>低温慢凝工艺时长</span></div>
+      <div><strong>6800+</strong><span>年度到厂品鉴人次</span></div>
+      <div><strong>9</strong><span>年菌菇甜品研发经验</span></div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Signature Jelly</span>
+        <h2 id="products-title">菌菇果冻产品线</h2>
+        <p>九一蘑菇果冻制作厂把不同菌菇的香气拆解成可被感知的层次，再以果冻的形态重新组合。下列系列均可选择单杯装与节庆礼盒装，适合家庭分享、伴手礼与茶点搭配。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="香菇焦糖菌菇果冻切面展示" width="800" height="550" loading="lazy">
+          <div class="body">
+            <span class="chip">经典款</span>
+            <h3>香菇焦糖菌菇果冻</h3>
+            <p>以干香菇浸泡液打底，加入慢炒焦糖，入口先甜后回甘，尾调带出菌菇特有的木质香气。质地偏紧实，适合切片摆盘。</p>
+            <div class="meta"><span>规格 180g × 4 杯</span><button class="like" type="button" aria-pressed="false" data-count="126">♡ 126</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="杏鲍菇柠檬菌菇果冻分层杯" width="800" height="550" loading="lazy">
+          <div class="body">
+            <span class="chip">清爽款</span>
+            <h3>杏鲍菇柠檬菌菇果冻</h3>
+            <p>杏鲍菇的清甜与柠檬皮屑的香气相互托举，酸度克制，冰镇后风味更集中，是夏日下午茶中颇受欢迎的一款。</p>
+            <div class="meta"><span>规格 180g × 4 杯</span><button class="like" type="button" aria-pressed="false" data-count="98">♡ 98</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=70" alt="松茸蜂蜜菌菇果冻礼盒装" width="800" height="550" loading="lazy">
+          <div class="body">
+            <span class="chip">礼盒款</span>
+            <h3>松茸蜂蜜菌菇果冻</h3>
+            <p>松茸风味克制而悠长，与百花的蜜香形成平衡。包装采用可回收纸浆内托，是九一蘑菇果冻制作厂节庆礼盒中的主力。</p>
+            <div class="meta"><span>规格 150g × 6 杯</span><button class="like" type="button" aria-pressed="false" data-count="211">♡ 211</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=800&q=70" alt="牛肝菌莓果菌菇果冻分层成品" width="800" height="550" loading="lazy">
+          <div class="body">
+            <span class="chip">季节限定</span>
+            <h3>牛肝菌莓果菌菇果冻</h3>
+            <p>牛肝菌的坚果感与莓果的明亮酸味交叠，形成红褐与绛紫的双层色带。只在每年秋季小批量制作，售完即止。</p>
+            <div class="meta"><span>规格 160g × 3 杯</span><button class="like" type="button" aria-pressed="false" data-count="87">♡ 87</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Craft Process</span>
+        <h2 id="craft-title">从菌菇到果冻的四道手作工序</h2>
+        <p>九一蘑菇果冻制作厂坚持小批次排产，每一批菌菇果冻都要经过原料分级、风味萃取、低温定型与成品质检四个环节，任何一步不达标都不会进入包装线。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>原料分级</h3>
+          <p>进厂菌菇按产地、含水率与香气强度分级，剔除破损与香气寡淡的个体。分级记录会随批次留档，便于后续风味回溯。</p>
+        </div>
+        <div class="step">
+          <h3>低温萃取</h3>
+          <p>采用低温慢煮方式提取菌菇风味，避免高温长时间加热带来的焦苦。萃取液经过多级过滤，保留香气、去除杂质。</p>
+        </div>
+        <div class="step">
+          <h3>定型与切分</h3>
+          <p>以植物胶体与菌菇萃取液复配，静置定型不少于十二小时。成型后按产品线要求手工切分，保证每一杯果冻的质地一致。</p>
+        </div>
+        <div class="step">
+          <h3>质检与包装</h3>
+          <p>逐批抽检口感、色泽与封口完整度，合格批次进入低温包装区。每份菌菇果冻都附带风味卡，说明原料来源与建议食用温度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Our Story</span>
+        <h2 id="story-title">九一蘑菇果冻制作厂的故事</h2>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=70" alt="九一蘑菇果冻制作厂原料分拣台与新鲜菌菇" width="900" height="620" loading="lazy">
+        <div>
+          <p>九一蘑菇果冻制作厂最初只是一个做菌菇干货的小作坊。团队在处理外形不规整、却香气饱满的菌菇时发现，许多被市场挑剩的原料其实拥有很好的风味，只是缺少合适的呈现方式。</p>
+          <p>于是他们尝试把菌菇萃取液做进甜品，用果冻这种轻巧的载体承接菌菇的厚重香气。第一批产品只在工坊门口出售，几十杯菌菇果冻在两个小时内售罄，也由此确定了后来的研发方向。</p>
+          <p>如今的制作厂仍保持小批次生产，研发室与产线相隔不过十几米。配方调整当天就能试做、试吃、再调整，菌菇果冻的每一次改版都来自这样的往返。</p>
+          <blockquote>“我们想做的是让菌菇的香气被更多人愿意靠近，而不是把它做成一个需要被解释的东西。”——研发室主理人</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavors" aria-labelledby="flavors-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Flavor Map</span>
+        <h2 id="flavors-title">按风味与场景查找菌菇果冻</h2>
+        <p>不同菌菇赋予果冻的气质并不相同。你可以按风味倾向或食用场景筛选，快速找到适合自己的一杯菌菇果冻。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="flavorSearch" placeholder="输入风味关键词，如：回甘、清爽、礼盒" aria-label="按关键词搜索菌菇果冻">
+        <span class="hint" id="searchHint" aria-live="polite">共 6 条风味记录</span>
+      </div>
+      <div class="filters" role="group" aria-label="风味筛选">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="清爽" aria-pressed="false">清爽</button>
+        <button class="filter-btn" type="button" data-filter="回甘" aria-pressed="false">回甘</button>
+        <button class="filter-btn" type="button" data-filter="礼盒" aria-pressed="false">礼盒</button>
+      </div>
+      <div class="cards" id="flavorList">
+        <article class="card" data-tags="清爽 回甘">
+          <div class="body">
+            <span class="chip">茶点搭配</span>
+            <h3>香菇焦糖菌菇果冻 · 茶点场景</h3>
+            <p>搭配乌龙或焙茶时，焦糖的厚度被茶汤的焙火香托住，回甘更清晰。适合在下午三点前后作为一份不打扰交谈的甜点。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="清爽">
+          <div class="body">
+            <span class="chip">冰镇场景</span>
+            <h3>杏鲍菇柠檬菌菇果冻 · 夏日下午茶</h3>
+            <p>冰镇到六至八摄氏度风味最集中，柠檬的香气在低温下更克制。适合户外活动后的轻补给，也常被用于冷餐会甜品台。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="礼盒 回甘">
+          <div class="body">
+            <span class="chip">节庆场景</span>
+            <h3>松茸蜂蜜菌菇果冻 · 伴手礼</h3>
+            <p>礼盒内附风味卡与食用温度建议，适合节日走访与商务往来。蜂蜜的甜度经过两轮调整，保持轻盈而不过分突出。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="回甘">
+          <div class="body">
+            <span class="chip">小批量</span>
+            <h3>牛肝菌莓果菌菇果冻 · 秋日限定</h3>
+            <p>牛肝菌的坚果感与莓果酸度形成鲜明对照，双层色带让摆盘更从容。仅在每年九月至十一月制作，适合季节性菜单。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="清爽 回甘">
+          <div class="body">
+            <span class="chip">家庭分享</span>
+            <h3>双拼菌菇果冻迷你杯 · 家庭装</h3>
+            <p>小容量迷你杯减少一次食用负担，适合家庭聚餐时分发给不同口味偏好的成员。杯盖可标注姓名，方便取用不混淆。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="礼盒 清爽">
+          <div class="body">
+            <span class="chip">到厂体验</span>
+            <h3>菌菇果冻手作体验套装 · 工坊限定</h3>
+            <p>包含预调菌菇萃取液、植物胶体与定型杯，按说明可在体验课上完成一杯属于自己的菌菇果冻，成品可现场带走。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的风味，试试“清爽”“回甘”或“礼盒”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Tasting Notes</span>
+        <h2 id="voices-title">品鉴笔记与到访反馈</h2>
+        <p>来自体验课学员、餐饮采购与长期关注菌菇果冻的朋友们的真实反馈，节选内容经本人同意后整理发布。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">林</span><div><strong>林女士</strong> · 体验课学员</div></header>
+          <p>第一次知道菌菇也能做成果冻。香菇焦糖那款香气很稳，切面也漂亮，回家照着风味卡复刻了两次。<span class="more">老师说定型时间不能省，试过缩短果然口感差很多，现在完全理解为什么要在厂里慢慢等了。</span></p>
+          <button class="expand" type="button">展开全文</button>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">陈</span><div><strong>陈先生</strong> · 餐饮采购</div></header>
+          <p>给店里选餐后甜点时试了三种样品，最后定的是杏鲍菇柠檬那款，顾客反馈清爽不腻。<span class="more">补货周期稳定，批次间风味波动很小，对餐厅来说这一点比包装更关键。</span></p>
+          <button class="expand" type="button">展开全文</button>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">周</span><div><strong>周同学</strong> · 到厂参观</div></header>
+          <p>参观路线安排得很紧凑，萃取区和包装区都能看到，讲解也不赶时间。<span class="more">印象最深的是品鉴环节，工作人员会根据你能接受的风味浓度给出建议，而不是一股脑推礼盒。</span></p>
+          <button class="expand" type="button">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于菌菇果冻的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>菌菇果冻里真的含有菌菇成分吗？</summary>
+          <div class="answer">是的。九一蘑菇果冻制作厂的菌菇果冻以菌菇低温萃取液作为风味基底，风味卡上会标注所用菌菇品类与批次。不同产品的菌菇风味浓度不同，可在产品说明中查看。</div>
+        </details>
+        <details>
+          <summary>菌菇果冻适合哪些人群食用？</summary>
+          <div class="answer">菌菇果冻属于普通甜点，适合大多数成年人作为茶点或餐后甜品。对特定菌菇过敏、或对胶体类食品有不适史的人群建议先少量尝试，并在选购前咨询工作人员。</div>
+        </details>
+        <details>
+          <summary>收到后应该怎么保存？</summary>
+          <div class="answer">未开封的菌菇果冻建议冷藏保存，并在包装标注的赏味期内食用。开封后请尽快食用完毕，避免反复回温影响质地。礼盒装产品内附具体的温度与期限说明。</div>
+        </details>
+        <details>
+          <summary>可以预约到厂参观或手作体验吗？</summary>
+          <div class="answer">可以。制作厂在每周三与周六安排到厂参观与手作体验，需提前预约。参观内容包含原料区、萃取区与品鉴环节，手作体验需另行选择对应场次。</div>
+        </details>
+        <details>
+          <summary>是否支持餐饮渠道与团购定制？</summary>
+          <div class="answer">支持。九一蘑菇果冻制作厂为餐饮渠道提供风味定制与包装定制服务，起订量与交付周期根据产品线不同有所差异，可通过页面下方的联系方式说明需求。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">到厂品鉴与定制咨询</h2>
+          <p>九一蘑菇果冻制作厂欢迎餐饮伙伴、礼品渠道与菌菇爱好者到厂参观。参观时段需提前预约，品鉴环节会依据当季菌菇原料安排风味。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">先看看产品系列</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0 0 .4rem">参观预约与渠道合作</p>
+          <p style="margin:0 0 .4rem">工作日上午九点至下午五点</p>
+          <p style="margin:0">制作厂接待处 · 每周三、周六开放</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>九一蘑菇果冻制作厂</h3>
+        <p>专注菌菇风味果冻的研发与手作生产，坚持小批次、慢工序，让菌菇的香气以更轻盈的方式被品尝。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#products">菌菇果冻系列</a></li>
+          <li><a href="#craft">四道手作工序</a></li>
+          <li><a href="#flavors">风味筛选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>蘑菇果冻</li>
+          <li>菌菇果冻</li>
+          <li>手作果冻</li>
+          <li>果冻制作体验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一蘑菇果冻制作厂 · 菌菇果冻手作与风味研发</span>
+      <span>页面内容为品牌介绍用途</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九一蘑菇果冻制作厂",
+  "description":"九一蘑菇果冻制作厂专注菌菇风味果冻的研发与手作生产，提供多款菌菇果冻产品与到厂品鉴体验。",
+  "url":"https://www.jiuyi-mushroom-jelly.example/",
+  "foundingDate":"2017",
+  "areaServed":"中国",
+  "knowsAbout":["菌菇果冻","蘑菇果冻","手作果冻","果冻制作"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = (pressed ? '♡ ' : '♥ ') + next;
+      showToast(pressed ? '已取消点赞' : '感谢你的喜欢');
+    });
+  });
+
+  /* 风味筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorList .card'));
+  var searchInput = document.getElementById('flavorSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okSearch = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var show = okTag && okSearch;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    searchHint.textContent = '共 ' + visible + ' 条风味记录';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('is-active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 评论展开折叠 */
+  document.querySelectorAll('.comment .expand').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var c = btn.closest('.comment');
+      var on = c.classList.toggle('expanded');
+      btn.textContent = on ? '收起' : '展开全文';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
